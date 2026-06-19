@@ -1,0 +1,449 @@
+.home-page {
+    background: #faeded;
+    color: #410606;
+}
+
+.home-page,
+.home-page * {
+    box-sizing: border-box;
+}
+
+.home-container {
+    margin: 0 auto;
+    max-width: 1494px;
+    padding: 0 24px;
+}
+
+.home-visually-hidden {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+.home-button {
+    align-items: center;
+    background: #8f1d1d;
+    border-radius: 12px;
+    color: #fcf7f7;
+    display: inline-flex;
+    font-size: 1rem;
+    justify-content: center;
+    min-height: 48px;
+    min-width: 244px;
+    padding: 0 24px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.home-button:hover {
+    background: #6f1515;
+}
+
+.home-button--small {
+    min-height: 40px;
+    min-width: 220px;
+}
+
+.home-button--wide {
+    max-width: 592px;
+    width: 100%;
+}
+
+.home-hero {
+    align-items: end;
+    background-color: #2a1919;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    min-height: 500px;
+    position: relative;
+}
+
+.home-hero__overlay {
+    background: linear-gradient(180deg, rgba(8, 0, 0, 0.18) 0%, rgba(8, 0, 0, 0.45) 100%);
+    inset: 0;
+    position: absolute;
+}
+
+.home-hero__content {
+    padding-bottom: 72px;
+    position: relative;
+    text-align: center;
+    width: 100%;
+}
+
+.home-hero h1 {
+    color: #f7d117;
+    font-family: "Bebas Neue", Impact, sans-serif;
+    font-size: clamp(4rem, 10vw, 8rem);
+    letter-spacing: 0.02em;
+    line-height: 0.95;
+    margin: 0;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.home-feature {
+    padding: 32px 0 48px;
+}
+
+.home-feature__inner {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.home-feature h2,
+.home-activities h2,
+.home-transport h2 {
+    color: #410606;
+    font-family: "Bebas Neue", Impact, sans-serif;
+    font-size: clamp(2.3rem, 5vw, 3rem);
+    letter-spacing: 0.15em;
+    line-height: 1.05;
+    margin: 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.home-feature__card {
+    background: #ffffff;
+    border-radius: 40px;
+    max-width: 1494px;
+    padding: 40px 52px;
+    width: 100%;
+}
+
+.home-feature__card p,
+.home-spotlight__content p,
+.home-activity-card__body p,
+.home-transport__content p,
+.home-transport__list li {
+    color: #0d0000;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 2.15;
+    margin: 0 0 16px;
+}
+
+.home-feature__card p:last-child,
+.home-spotlight__content p:last-child,
+.home-activity-card__body p:last-child,
+.home-transport__content p:last-child {
+    margin-bottom: 0;
+}
+
+.home-gallery-section {
+    background: #fce3e3;
+    padding: 32px 0 40px;
+}
+
+.home-gallery {
+    position: relative;
+}
+
+.home-gallery__button {
+    align-items: center;
+    background: #1a0101;
+    border: 0;
+    border-radius: 999px;
+    color: #fcf7f7;
+    cursor: pointer;
+    display: flex;
+    font-size: 1.9rem;
+    height: 60px;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    z-index: 2;
+}
+
+.home-gallery__button--prev {
+    left: -30px;
+}
+
+.home-gallery__button--next {
+    right: -30px;
+}
+
+.home-gallery__viewport {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+}
+
+.home-gallery__viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.home-gallery__track {
+    display: flex;
+    gap: 32px;
+}
+
+.home-gallery__card {
+    flex: 0 0 min(100%, 720px);
+    scroll-snap-align: start;
+}
+
+.home-gallery__label {
+    color: #410606;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.8;
+    margin: 0 0 10px;
+    text-align: center;
+}
+
+.home-gallery__card img,
+.home-spotlight__media img,
+.home-spotlight__double-media img,
+.home-activity-card__image img,
+.home-transport__media img {
+    border-radius: 8px;
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+
+.home-gallery__card img {
+    height: 550px;
+}
+
+.home-spotlight {
+    padding: 24px 0 36px;
+}
+
+.home-spotlight--soft {
+    padding-top: 8px;
+}
+
+.home-spotlight__grid {
+    align-items: center;
+    display: grid;
+    gap: 48px;
+}
+
+.home-spotlight__grid--image-left {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+}
+
+.home-spotlight__grid--image-right {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+}
+
+.home-spotlight__content h3 {
+    color: #410606;
+    font-family: Poppins, Arial, sans-serif;
+    font-size: clamp(1.9rem, 4vw, 2.2rem);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 16px;
+    text-align: center;
+}
+
+.home-spotlight__media img {
+    min-height: 420px;
+}
+
+.home-spotlight__double-media {
+    display: grid;
+    gap: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.home-spotlight__double-media img {
+    height: 540px;
+}
+
+.home-activities {
+    padding: 32px 0 56px;
+}
+
+.home-activities__grid {
+    display: grid;
+    gap: 32px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 36px;
+}
+
+.home-activity-card {
+    background: #e5daa1;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.home-activity-card--wide {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+}
+
+.home-activity-card--wide .home-activity-card__image {
+    order: 2;
+}
+
+.home-activity-card__image img {
+    height: 370px;
+}
+
+.home-activity-card--wide .home-activity-card__image img {
+    height: 100%;
+    min-height: 470px;
+}
+
+.home-activity-card__body {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+    padding: 28px 32px 32px;
+    text-align: center;
+}
+
+.home-activity-card__body h3 {
+    color: #410606;
+    font-family: "Bebas Neue", Impact, sans-serif;
+    font-size: 2rem;
+    line-height: 1.15;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.home-transport {
+    background: #e5daa1;
+    padding: 24px 0;
+}
+
+.home-transport__grid {
+    align-items: stretch;
+    display: grid;
+    gap: 36px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+}
+
+.home-transport__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 613px;
+}
+
+.home-transport__content h2 {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.home-transport__list {
+    margin: 0 0 24px 24px;
+    padding: 0;
+}
+
+.home-transport__list li {
+    margin-bottom: 8px;
+}
+
+.home-transport__media img {
+    height: 100%;
+    min-height: 613px;
+}
+
+@media (max-width: 1200px) {
+    .home-gallery__button--prev {
+        left: 12px;
+    }
+
+    .home-gallery__button--next {
+        right: 12px;
+    }
+
+    .home-spotlight__grid,
+    .home-transport__grid,
+    .home-activity-card--wide {
+        grid-template-columns: 1fr;
+    }
+
+    .home-activity-card--wide .home-activity-card__image {
+        order: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-container {
+        padding: 0 16px;
+    }
+
+    .home-hero {
+        min-height: 360px;
+    }
+
+    .home-hero__content {
+        padding-bottom: 48px;
+    }
+
+    .home-feature {
+        padding-top: 24px;
+    }
+
+    .home-feature__card {
+        border-radius: 24px;
+        padding: 28px 24px;
+    }
+
+    .home-gallery__track,
+    .home-activities__grid,
+    .home-spotlight__double-media {
+        gap: 20px;
+    }
+
+    .home-gallery__button {
+        display: none;
+    }
+
+    .home-gallery__card {
+        flex-basis: 100%;
+    }
+
+    .home-gallery__card img {
+        height: 320px;
+    }
+
+    .home-spotlight__media img,
+    .home-spotlight__double-media img,
+    .home-activity-card__image img,
+    .home-activity-card--wide .home-activity-card__image img,
+    .home-transport__media img {
+        min-height: 280px;
+    }
+
+    .home-activities__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-transport__content h2,
+    .home-back-top .home-container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .home-button,
+    .home-button--small,
+    .home-button--wide {
+        min-width: 100%;
+    }
+}
